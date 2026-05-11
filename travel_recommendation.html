@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelEase - Discover Your Next Adventure</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Task 2: Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <h1>TravelEase</h1>
+        </div>
+        <ul class="nav-links">
+            <li><a href="travel_recommendation.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Enter keyword (beach, temple, country)...">
+            <button id="btnSearch">Search</button>
+            <button id="btnReset">Reset</button>
+        </div>
+    </nav>
+
+    <!-- Task 3: Home Page Content -->
+    <div class="home-content">
+        <div class="intro-box">
+            <h1>EXPLORE THE WORLD</h1>
+            <p>From serene beaches to ancient temples, find the perfect destination for your next getaway. We provide curated recommendations tailored to your interests.</p>
+            <div class="social-icons">
+                <!-- Add social icons here if desired -->
+            </div>
+        </div>
+        
+        <!-- Task 8: Results Section (Logic in JS) -->
+        <div id="resultContainer" class="result-grid"></div>
+    </div>
+
+    <script src="travel_recommendation.js"></script>
+</body>
+</html>
